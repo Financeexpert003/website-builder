@@ -1,0 +1,5 @@
+- [ ] Build SHOOTIX’s seven pages, responsive navigation, and portfolio/gallery interactions.
+- [ ] Add unique page titles, descriptions, and Open Graph/Twitter sharing metadata.
+- [ ] Create original cinematic imagery and use it across the site.
+- [ ] Complete the enquiry flow; persistent storage requires Lovable Cloud, and public contact details are awaiting the user.
+- [ ] Replace the text wordmark with the supplied logo if provided.
