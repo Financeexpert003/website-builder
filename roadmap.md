@@ -1,3 +1,4 @@
+- [ ] Start with shared navigation/layout and the homepage before the remaining pages.
 - [ ] Build SHOOTIX’s seven pages, responsive navigation, and portfolio/gallery interactions.
 - [ ] Add unique page titles, descriptions, and Open Graph/Twitter sharing metadata.
 - [ ] Create original cinematic imagery and use it across the site.
