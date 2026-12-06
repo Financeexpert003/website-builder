@@ -3,6 +3,7 @@ import { Link, useLocation } from "@tanstack/react-router";
 import { ArrowUpRight, Menu, X } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
+import shootixLogo from "@/assets/shootix-logo.png.asset.json";
 
 const navigation = [
   { label: "Who We Are", to: "/about" },
@@ -14,9 +15,7 @@ const navigation = [
 
 function BrandMark() {
   return (
-    <span className="brand-wordmark" aria-label="SHOOTIX">
-      SHOOTI<span className="brand-x">X</span>
-    </span>
+    <img className="brand-logo" src={shootixLogo.url} alt="SHOOTIX logo" width={72} height={72} />
   );
 }
 
